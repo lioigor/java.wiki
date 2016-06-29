@@ -21,4 +21,3 @@ Fig 4 . The window display a list of trains
 <a href="http://pixs.ru/showimage/1jpg_7299630_22524437.jpg"><img src="http://i11.pixs.ru/storage/4/3/7/1jpg_7299630_22524437.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a>
 
 Fig 5 . Window for administrator
-</div>
